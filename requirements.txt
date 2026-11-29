@@ -1,0 +1,15 @@
+# Automobile sales forecasting project (sales_forecasting_2.ipynb)
+# Notebook was originally run with Python 3.12.
+# Install with:  pip install -r requirements.txt
+
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+statsmodels>=0.14
+scikit-learn>=1.4
+pmdarima>=2.0.4
+tensorflow>=2.16
+
+# To open and run the notebook
+notebook
+ipykernel
